@@ -1,0 +1,17 @@
+{
+  "initial": {
+    "A": 1,
+    "R": 2,
+    "U": 0
+  },
+  "residual": {
+    "A": 3,
+    "R": 0,
+    "U": 0
+  },
+  "options": {
+    "design": 2,
+    "protective": 1,
+    "information": 1
+  }
+}

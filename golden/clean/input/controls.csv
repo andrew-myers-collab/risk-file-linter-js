@@ -1,0 +1,5 @@
+control_id,description,option,requirement_ids,implemented
+RC-01,Thermostat limit,design,REQ-01,Y
+RC-02,Warning label,information,REQ-02,Y
+RC-03,Snap lock,design,REQ-03,Y
+RC-04,Diffuser,protective,REQ-04,Y

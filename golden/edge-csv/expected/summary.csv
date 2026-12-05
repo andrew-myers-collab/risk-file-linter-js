@@ -1,0 +1,10 @@
+group,key,count
+initial,A,2
+initial,R,0
+initial,U,3
+residual,A,1
+residual,R,2
+residual,U,1
+options,design,1
+options,protective,0
+options,information,1

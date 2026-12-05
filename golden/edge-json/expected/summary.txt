@@ -1,0 +1,8 @@
+Regions    A   R   U
+initial    0   1   2
+residual   1   0   1
+
+Controls by option
+design         2
+protective     0
+information    1

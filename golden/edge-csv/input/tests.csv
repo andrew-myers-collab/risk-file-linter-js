@@ -1,0 +1,5 @@
+test_id,title,result,date,report_ref
+TST-1,Guard test,pass,,
+TST-2,Guard test 2,fail,2026-02-01,VR-1
+TST-3,Orphan test,not_run,,
+TST-4,Bad result,passed,,

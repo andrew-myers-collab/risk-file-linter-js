@@ -1,0 +1,90 @@
+[
+  {
+    "hazard_id": "HAZ-1",
+    "initial_region": "U",
+    "control_id": "RC-1",
+    "option": "design",
+    "control_state": "failed",
+    "req_id": "REQ-1",
+    "test_id": "TST-1",
+    "result": "pass",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-1",
+    "initial_region": "U",
+    "control_id": "RC-1",
+    "option": "design",
+    "control_state": "failed",
+    "req_id": "REQ-1",
+    "test_id": "TST-2",
+    "result": "fail",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-1",
+    "initial_region": "U",
+    "control_id": "RC-1",
+    "option": "design",
+    "control_state": "failed",
+    "req_id": "REQ-9",
+    "test_id": "",
+    "result": "",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-1",
+    "initial_region": "U",
+    "control_id": "RC-X",
+    "option": "",
+    "control_state": "missing",
+    "req_id": "",
+    "test_id": "",
+    "result": "",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-1",
+    "initial_region": "A",
+    "control_id": "rc-1",
+    "option": "",
+    "control_state": "missing",
+    "req_id": "",
+    "test_id": "",
+    "result": "",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-3",
+    "initial_region": "",
+    "control_id": "RC-2",
+    "option": "information",
+    "control_state": "open",
+    "req_id": "REQ-2",
+    "test_id": "",
+    "result": "",
+    "residual_region": ""
+  },
+  {
+    "hazard_id": "HAZ-4",
+    "initial_region": "A",
+    "control_id": "RC-2",
+    "option": "information",
+    "control_state": "open",
+    "req_id": "REQ-2",
+    "test_id": "",
+    "result": "",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-5",
+    "initial_region": "U",
+    "control_id": "RC-2",
+    "option": "information",
+    "control_state": "open",
+    "req_id": "REQ-2",
+    "test_id": "",
+    "result": "",
+    "residual_region": "R"
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "findings": [
+    {
+      "table": "hazards",
+      "id": "HAZ-1",
+      "rule": "RFL001",
+      "severity": "ERROR",
+      "message": "ID appears 2 times in hazards"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-1",
+      "rule": "RFL002",
+      "severity": "ERROR",
+      "message": "control_ids references missing control RC-X"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-1",
+      "rule": "RFL002",
+      "severity": "ERROR",
+      "message": "control_ids references missing control rc-1"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-1",
+      "rule": "RFL031",
+      "severity": "ERROR",
+      "message": "residual risk U (S4 P3) and no benefit-risk reference"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-3",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "probability '9' is not an integer 1..5"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-3",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "residual_probability 'x' is not an integer 1..5"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-3",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "residual_severity '0' is not an integer 1..5"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-3",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "severity 'high' is not an integer 1..5"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-4",
+      "rule": "RFL033",
+      "severity": "ERROR",
+      "message": "residual severity 3 is higher than initial severity 2"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-5",
+      "rule": "RFL034",
+      "severity": "WARN",
+      "message": "severity goes down from 4 to 3 with information-only controls"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-5",
+      "rule": "RFL035",
+      "severity": "WARN",
+      "message": "initial risk U and all controls are 'information'; design and protective options come first"
+    },
+    {
+      "table": "hazards",
+      "id": "row 3",
+      "rule": "RFL003",
+      "severity": "ERROR",
+      "message": "required cell 'hazard_id' is empty"
+    },
+    {
+      "table": "controls",
+      "id": "RC-1",
+      "rule": "RFL002",
+      "severity": "ERROR",
+      "message": "requirement_ids references missing requirement REQ-9"
+    },
+    {
+      "table": "controls",
+      "id": "RC-1",
+      "rule": "RFL020",
+      "severity": "ERROR",
+      "message": "verification failed: TST-2"
+    },
+    {
+      "table": "controls",
+      "id": "RC-1",
+      "rule": "RFL022",
+      "severity": "ERROR",
+      "message": "control is not implemented but a hazard that uses it has residual values"
+    },
+    {
+      "table": "controls",
+      "id": "RC-2",
+      "rule": "RFL001",
+      "severity": "ERROR",
+      "message": "ID appears 2 times in controls"
+    },
+    {
+      "table": "controls",
+      "id": "RC-2",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "implemented 'maybe' is not one of Y|N"
+    },
+    {
+      "table": "controls",
+      "id": "RC-2",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "option 'warning' is not one of design|protective|information"
+    },
+    {
+      "table": "controls",
+      "id": "RC-2",
+      "rule": "RFL012",
+      "severity": "ERROR",
+      "message": "control has no requirement_ids"
+    },
+    {
+      "table": "controls",
+      "id": "RC-2",
+      "rule": "RFL021",
+      "severity": "WARN",
+      "message": "verification open: no tests for REQ-2"
+    },
+    {
+      "table": "requirements",
+      "id": "REQ-2",
+      "rule": "RFL013",
+      "severity": "ERROR",
+      "message": "linked requirement has no test_ids"
+    },
+    {
+      "table": "requirements",
+      "id": "REQ-3",
+      "rule": "RFL015",
+      "severity": "INFO",
+      "message": "requirement is linked from no control (listed for review)"
+    },
+    {
+      "table": "tests",
+      "id": "TST-1",
+      "rule": "RFL023",
+      "severity": "WARN",
+      "message": "test is pass but date and report_ref is empty"
+    },
+    {
+      "table": "tests",
+      "id": "TST-4",
+      "rule": "RFL004",
+      "severity": "ERROR",
+      "message": "result 'passed' is not one of pass|fail|not_run"
+    },
+    {
+      "table": "tests",
+      "id": "TST-4",
+      "rule": "RFL014",
+      "severity": "WARN",
+      "message": "test is referenced by no requirement (orphan)"
+    }
+  ],
+  "summary": {
+    "ERROR": 19,
+    "WARN": 5,
+    "INFO": 1
+  }
+}

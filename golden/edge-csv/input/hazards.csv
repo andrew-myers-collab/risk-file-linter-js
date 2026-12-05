@@ -1,0 +1,8 @@
+﻿hazard_id,hazard,hazardous_situation,harm,severity,probability,control_ids,residual_severity,residual_probability,benefit_risk_ref
+HAZ-1,"Heat, surface","User says ""hot"" often",Burn,4,3,RC-1 ; RC-X;RC-1,4,3,
+HAZ-1,Duplicate hazard,Same ID again,Burn,2,2,rc-1,2,2,
+
+,No ID hazard,Row with no ID,Harm,5,5,,,,
+HAZ-3,Bad values,Text levels,Harm,high,9,RC-2,0,x,BR-1
+HAZ-4,Residual higher,Raised,Harm,2,2,RC-2,3,3,BR-2
+HAZ-5,Info only,Only labels,Harm,4,3,RC-2,3,3,BR-3

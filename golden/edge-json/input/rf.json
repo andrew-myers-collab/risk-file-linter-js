@@ -1,0 +1,112 @@
+{
+  "hazards": [
+    {
+      "hazard_id": "H-1",
+      "hazard": "Zeit über",
+      "hazardous_situation": "Café use",
+      "harm": "Minor",
+      "severity": 3,
+      "probability": 3,
+      "control_ids": "C-1; C-2",
+      "residual_severity": 3,
+      "residual_probability": null,
+      "benefit_risk_ref": null
+    },
+    {
+      "hazard_id": "H-2",
+      "hazard": "Light",
+      "hazardous_situation": "Dark room",
+      "harm": "Minor",
+      "severity": "4",
+      "probability": "3",
+      "control_ids": [
+        "C-1"
+      ],
+      "residual_severity": "1",
+      "residual_probability": "1",
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "H-3",
+      "hazard": "Spark",
+      "hazardous_situation": "Wet contact",
+      "harm": "Shock",
+      "severity": 4,
+      "probability": 4,
+      "control_ids": [
+        "C-3"
+      ],
+      "residual_severity": 4,
+      "residual_probability": 3,
+      "benefit_risk_ref": ""
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "C-1",
+      "description": "Cap",
+      "option": "design",
+      "requirement_ids": [
+        "R-1"
+      ],
+      "implemented": true
+    },
+    {
+      "control_id": "C-2",
+      "description": "Sign",
+      "option": "information",
+      "requirement_ids": "R-2",
+      "implemented": false
+    },
+    {
+      "control_id": "C-3",
+      "description": "Seal",
+      "option": "design",
+      "requirement_ids": [
+        "R-1",
+        "R-2"
+      ],
+      "implemented": "Y"
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "R-1",
+      "text": "Cap fits",
+      "test_ids": [
+        "T-1"
+      ]
+    },
+    {
+      "req_id": "R-2",
+      "text": "Sign readable",
+      "test_ids": [
+        "T-2",
+        "T-3"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "test_id": "T-1",
+      "title": "Fit",
+      "result": "pass",
+      "date": "2026-03-01",
+      "report_ref": "VR-9"
+    },
+    {
+      "test_id": "T-2",
+      "title": "Read",
+      "result": "pass",
+      "date": "2026-03-02",
+      "report_ref": "VR-9"
+    },
+    {
+      "test_id": "T-3",
+      "title": "Read far",
+      "result": "pass",
+      "date": "2026-03-02",
+      "report_ref": "VR-9"
+    }
+  ]
+}

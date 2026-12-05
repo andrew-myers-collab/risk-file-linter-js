@@ -1,0 +1,14 @@
+{
+  "lint.txt": 1,
+  "lint.json": 1,
+  "lint.csv": 1,
+  "lint.md": 1,
+  "trace.txt": 0,
+  "trace.json": 0,
+  "trace.csv": 0,
+  "trace.md": 0,
+  "summary.txt": 0,
+  "summary.json": 0,
+  "summary.csv": 0,
+  "summary.md": 0
+}

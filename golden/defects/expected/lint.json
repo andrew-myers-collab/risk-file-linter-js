@@ -1,0 +1,107 @@
+{
+  "findings": [
+    {
+      "table": "hazards",
+      "id": "HAZ-003",
+      "rule": "RFL010",
+      "severity": "ERROR",
+      "message": "initial risk U (S4 P3) and no risk control"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-006",
+      "rule": "RFL031",
+      "severity": "ERROR",
+      "message": "residual risk U (S4 P3) and no benefit-risk reference"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-007",
+      "rule": "RFL033",
+      "severity": "ERROR",
+      "message": "residual probability 2 is higher than initial probability 1"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-008",
+      "rule": "RFL034",
+      "severity": "WARN",
+      "message": "severity goes down from 4 to 3 with information-only controls"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-008",
+      "rule": "RFL035",
+      "severity": "WARN",
+      "message": "initial risk U and all controls are 'information'; design and protective options come first"
+    },
+    {
+      "table": "hazards",
+      "id": "HAZ-009",
+      "rule": "RFL002",
+      "severity": "ERROR",
+      "message": "control_ids references missing control RC-099"
+    },
+    {
+      "table": "controls",
+      "id": "RC-004",
+      "rule": "RFL020",
+      "severity": "ERROR",
+      "message": "verification failed: TST-004"
+    },
+    {
+      "table": "controls",
+      "id": "RC-005",
+      "rule": "RFL021",
+      "severity": "WARN",
+      "message": "verification open: not_run TST-005; no tests for REQ-011"
+    },
+    {
+      "table": "controls",
+      "id": "RC-007",
+      "rule": "RFL011",
+      "severity": "WARN",
+      "message": "control is linked from no hazard (orphan)"
+    },
+    {
+      "table": "controls",
+      "id": "RC-008",
+      "rule": "RFL012",
+      "severity": "ERROR",
+      "message": "control has no requirement_ids"
+    },
+    {
+      "table": "requirements",
+      "id": "REQ-011",
+      "rule": "RFL013",
+      "severity": "ERROR",
+      "message": "linked requirement has no test_ids"
+    },
+    {
+      "table": "requirements",
+      "id": "REQ-018",
+      "rule": "RFL015",
+      "severity": "INFO",
+      "message": "requirement is linked from no control (listed for review)"
+    },
+    {
+      "table": "tests",
+      "id": "TST-012",
+      "rule": "RFL023",
+      "severity": "WARN",
+      "message": "test is pass but date is empty"
+    },
+    {
+      "table": "tests",
+      "id": "TST-019",
+      "rule": "RFL014",
+      "severity": "WARN",
+      "message": "test is referenced by no requirement (orphan)"
+    }
+  ],
+  "summary": {
+    "ERROR": 7,
+    "WARN": 6,
+    "INFO": 1
+  }
+}

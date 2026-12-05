@@ -1,0 +1,57 @@
+[
+  {
+    "hazard_id": "HAZ-01",
+    "initial_region": "R",
+    "control_id": "RC-01",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-01",
+    "test_id": "TST-01",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-01",
+    "initial_region": "R",
+    "control_id": "RC-02",
+    "option": "information",
+    "control_state": "verified",
+    "req_id": "REQ-02",
+    "test_id": "TST-02",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-02",
+    "initial_region": "A",
+    "control_id": "RC-03",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-03",
+    "test_id": "TST-03",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-02",
+    "initial_region": "A",
+    "control_id": "RC-03",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-03",
+    "test_id": "TST-04",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-03",
+    "initial_region": "R",
+    "control_id": "RC-04",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-04",
+    "test_id": "TST-05",
+    "result": "pass",
+    "residual_region": "A"
+  }
+]

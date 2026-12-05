@@ -1,0 +1,37 @@
+{
+  "findings": [
+    {
+      "table": "hazards",
+      "id": "H-1",
+      "rule": "RFL030",
+      "severity": "ERROR",
+      "message": "hazard has risk controls but no residual severity or probability"
+    },
+    {
+      "table": "hazards",
+      "id": "H-3",
+      "rule": "RFL031",
+      "severity": "ERROR",
+      "message": "residual risk U (S4 P3) and no benefit-risk reference"
+    },
+    {
+      "table": "hazards",
+      "id": "H-3",
+      "rule": "RFL036",
+      "severity": "WARN",
+      "message": "all controls are verified but residual risk is still U; check the evaluation"
+    },
+    {
+      "table": "controls",
+      "id": "C-2",
+      "rule": "RFL022",
+      "severity": "ERROR",
+      "message": "control is not implemented but a hazard that uses it has residual values"
+    }
+  ],
+  "summary": {
+    "ERROR": 3,
+    "WARN": 1,
+    "INFO": 0
+  }
+}

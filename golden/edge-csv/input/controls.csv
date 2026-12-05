@@ -1,0 +1,4 @@
+control_id,description,option,requirement_ids,implemented
+RC-1,"Guard; with semicolon",design,REQ-1;REQ-9,N
+RC-2,Label,information,REQ-2,Y
+RC-2,Label copy,warning,,maybe

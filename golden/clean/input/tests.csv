@@ -1,0 +1,6 @@
+test_id,title,result,date,report_ref
+TST-01,Heat test,pass,2026-01-05,VR-DEMO-01
+TST-02,Label check,pass,2026-01-06,VR-DEMO-02
+TST-03,Pull test A,pass,2026-01-07,VR-DEMO-03
+TST-04,Pull test B,pass,2026-01-07,VR-DEMO-03
+TST-05,Diffuser check,pass,2026-01-08,VR-DEMO-04

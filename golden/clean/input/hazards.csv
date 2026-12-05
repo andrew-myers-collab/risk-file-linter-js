@@ -1,0 +1,4 @@
+hazard_id,hazard,hazardous_situation,harm,severity,probability,control_ids,residual_severity,residual_probability,benefit_risk_ref
+HAZ-01,Surface heat,Long contact with the DEMO lamp,Minor burn,3,3,RC-01;RC-02,3,1,
+HAZ-02,Loose cover,Cover opens during use,Small cut,2,2,RC-03,2,1,
+HAZ-03,Glare,Bright light in the eyes,Discomfort,1,4,RC-04,1,2,

@@ -1,0 +1,36 @@
+Risk file: 12 hazards, 14 controls, 18 requirements, 20 tests
+hazards:HAZ-003: RFL010 ERROR initial risk U (S4 P3) and no risk control
+hazards:HAZ-006: RFL031 ERROR residual risk U (S4 P3) and no benefit-risk reference
+hazards:HAZ-007: RFL033 ERROR residual probability 2 is higher than initial probability 1
+hazards:HAZ-008: RFL034 WARN severity goes down from 4 to 3 with information-only controls
+hazards:HAZ-008: RFL035 WARN initial risk U and all controls are 'information'; design and protective options come first
+hazards:HAZ-009: RFL002 ERROR control_ids references missing control RC-099
+controls:RC-004: RFL020 ERROR verification failed: TST-004
+controls:RC-005: RFL021 WARN verification open: not_run TST-005; no tests for REQ-011
+controls:RC-007: RFL011 WARN control is linked from no hazard (orphan)
+controls:RC-008: RFL012 ERROR control has no requirement_ids
+requirements:REQ-011: RFL013 ERROR linked requirement has no test_ids
+requirements:REQ-018: RFL015 INFO requirement is linked from no control (listed for review)
+tests:TST-012: RFL023 WARN test is pass but date is empty
+tests:TST-019: RFL014 WARN test is referenced by no requirement (orphan)
+7 ERROR, 6 WARN, 1 INFO
+
+Regions    A   R   U
+initial    3   5   4
+residual   7   3   1
+
+Controls by option
+design         7
+protective     4
+information    3
+
+Trace (first 8 of 21 rows)
+hazard_id  initial_region  control_id  option       control_state  req_id   test_id  result   residual_region
+HAZ-001    R               RC-001      design       verified       REQ-001  TST-001  pass     A
+HAZ-001    R               RC-002      information  verified       REQ-002  TST-002  pass     A
+HAZ-002    R               RC-003      design       verified       REQ-003  TST-003  pass     A
+HAZ-002    R               RC-003      design       verified       REQ-008  TST-008  pass     A
+HAZ-003    U
+HAZ-004    R               RC-004      protective   failed         REQ-004  TST-004  fail     A
+HAZ-005    A               RC-006      design       verified       REQ-006  TST-006  pass     A
+HAZ-006    U               RC-005      design       open           REQ-005  TST-005  not_run  U

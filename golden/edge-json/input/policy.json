@@ -1,0 +1,12 @@
+{
+  "note": "Example only. Synthetic demo matrix, not an official or recommended matrix.",
+  "severity_levels": 5,
+  "probability_levels": 5,
+  "matrix": [
+    "AAARR",
+    "AARRU",
+    "ARRUU",
+    "RRUUU",
+    "RUUUU"
+  ]
+}

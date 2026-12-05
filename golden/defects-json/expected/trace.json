@@ -1,0 +1,233 @@
+[
+  {
+    "hazard_id": "HAZ-001",
+    "initial_region": "R",
+    "control_id": "RC-001",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-001",
+    "test_id": "TST-001",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-001",
+    "initial_region": "R",
+    "control_id": "RC-002",
+    "option": "information",
+    "control_state": "verified",
+    "req_id": "REQ-002",
+    "test_id": "TST-002",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-002",
+    "initial_region": "R",
+    "control_id": "RC-003",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-003",
+    "test_id": "TST-003",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-002",
+    "initial_region": "R",
+    "control_id": "RC-003",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-008",
+    "test_id": "TST-008",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-003",
+    "initial_region": "U",
+    "control_id": "",
+    "option": "",
+    "control_state": "",
+    "req_id": "",
+    "test_id": "",
+    "result": "",
+    "residual_region": ""
+  },
+  {
+    "hazard_id": "HAZ-004",
+    "initial_region": "R",
+    "control_id": "RC-004",
+    "option": "protective",
+    "control_state": "failed",
+    "req_id": "REQ-004",
+    "test_id": "TST-004",
+    "result": "fail",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-005",
+    "initial_region": "A",
+    "control_id": "RC-006",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-006",
+    "test_id": "TST-006",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-006",
+    "initial_region": "U",
+    "control_id": "RC-005",
+    "option": "design",
+    "control_state": "open",
+    "req_id": "REQ-005",
+    "test_id": "TST-005",
+    "result": "not_run",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-006",
+    "initial_region": "U",
+    "control_id": "RC-005",
+    "option": "design",
+    "control_state": "open",
+    "req_id": "REQ-011",
+    "test_id": "",
+    "result": "",
+    "residual_region": "U"
+  },
+  {
+    "hazard_id": "HAZ-007",
+    "initial_region": "A",
+    "control_id": "RC-009",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-009",
+    "test_id": "TST-009",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-008",
+    "initial_region": "U",
+    "control_id": "RC-010",
+    "option": "information",
+    "control_state": "verified",
+    "req_id": "REQ-010",
+    "test_id": "TST-010",
+    "result": "pass",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-009",
+    "initial_region": "U",
+    "control_id": "RC-011",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-012",
+    "test_id": "TST-011",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-009",
+    "initial_region": "U",
+    "control_id": "RC-011",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-012",
+    "test_id": "TST-012",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-009",
+    "initial_region": "U",
+    "control_id": "RC-099",
+    "option": "",
+    "control_state": "missing",
+    "req_id": "",
+    "test_id": "",
+    "result": "",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-010",
+    "initial_region": "A",
+    "control_id": "RC-008",
+    "option": "protective",
+    "control_state": "open",
+    "req_id": "",
+    "test_id": "",
+    "result": "",
+    "residual_region": "A"
+  },
+  {
+    "hazard_id": "HAZ-011",
+    "initial_region": "R",
+    "control_id": "RC-012",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-013",
+    "test_id": "TST-013",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-011",
+    "initial_region": "R",
+    "control_id": "RC-012",
+    "option": "design",
+    "control_state": "verified",
+    "req_id": "REQ-014",
+    "test_id": "TST-014",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-012",
+    "initial_region": "R",
+    "control_id": "RC-013",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-015",
+    "test_id": "TST-015",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-012",
+    "initial_region": "R",
+    "control_id": "RC-013",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-016",
+    "test_id": "TST-016",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-012",
+    "initial_region": "R",
+    "control_id": "RC-013",
+    "option": "protective",
+    "control_state": "verified",
+    "req_id": "REQ-016",
+    "test_id": "TST-017",
+    "result": "pass",
+    "residual_region": "R"
+  },
+  {
+    "hazard_id": "HAZ-012",
+    "initial_region": "R",
+    "control_id": "RC-014",
+    "option": "information",
+    "control_state": "verified",
+    "req_id": "REQ-017",
+    "test_id": "TST-018",
+    "result": "pass",
+    "residual_region": "R"
+  }
+]
