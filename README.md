@@ -1,5 +1,7 @@
 # risk-file-linter-js
 
+[![ci](https://github.com/andrew-myers-collab/risk-file-linter-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/risk-file-linter-js/actions/workflows/ci.yml)
+
 JavaScript port of `risk-file-linter` (Python). A risk management file is a chain: hazard, risk control,
 requirement, verification test. The chain breaks quietly: a control has no requirement, a requirement has no
 test, a failed test sits behind a control that looks verified, or a residual risk is higher than the initial
